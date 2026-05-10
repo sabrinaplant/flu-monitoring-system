@@ -4,7 +4,7 @@ import pandas as pd
 df = pd.read_csv('data/raw/VIW_FNT.csv')
 print(f"Raw dataset: {df.shape[0]} rows, {df.shape[1]} columns")
 
-#  2. SELECT ONLY THE COLUMNS WE NEED 
+#  2. SELECT ONLY THE COLUMNS NEEDED 
 # Only keeping the columns relevant to the analysis
 columns_to_keep = [
     'WHOREGION',              # WHO region 
