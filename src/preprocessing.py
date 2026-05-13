@@ -87,7 +87,7 @@ COUNTRIES = {
     "Nigeria": (9.1, 7.5),
     "Egypt": (30.1, 31.2),
     "Saudi Arabia": (24.7, 46.7),
-    "Russia": (55.8, 37.6),
+    "Russian Federation": (55.8, 37.6),
     "Indonesia": (-6.2, 106.8)
 }
 
