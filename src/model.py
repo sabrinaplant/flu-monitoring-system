@@ -28,7 +28,7 @@ print(f"Rows available: {len(country_df)}")
 
 # 3. preparing features for the model
 # using week number, year and temperature as input features
-# and confirmed cases as the thing we want to predict
+# and confirmed cases as the thing i want to predict
 country_df['week_num'] = range(len(country_df))
 
 features = ['week_num', 'week', 'avg_temperature', 'avg_humidity']
