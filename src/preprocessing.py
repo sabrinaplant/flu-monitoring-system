@@ -60,6 +60,14 @@ df = df.drop_duplicates()
 after = len(df)
 print(f"Removed {before - after} duplicate rows")
 
+# 6b. handling country duplicates
+# some countries like UK report data from multiple sources
+# keeping the row with the highest confirmed cases for each country/week combination
+df = df.sort_values('confirmed_cases', ascending=False)
+df = df.drop_duplicates(subset=['country', 'year', 'week'], keep='first')
+df = df.sort_values(['country', 'week_start_date'])
+print(f"After removing country/week duplicates: {df.shape[0]} rows")
+
 # 7. saving the cleaned dataset
 df.to_csv('data/processed/flunet_cleaned.csv', index=False)
 print(f"\nCleaned dataset saved: {df.shape[0]} rows, {df.shape[1]} columns")
