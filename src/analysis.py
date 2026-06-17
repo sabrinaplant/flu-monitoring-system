@@ -160,7 +160,7 @@ def normalise(series):
 country_scores['cases_score'] = normalise(country_scores['avg_cases'])
 country_scores['max_cases_score'] = normalise(country_scores['max_cases'])
 
-# for temperature invert it so colder = higher risk score
+# for temperature I've inverted it so colder = higher risk score
 country_scores['temp_score'] = 1 - normalise(country_scores['avg_temperature'])
 country_scores['ili_score'] = normalise(country_scores['avg_ili'])
 

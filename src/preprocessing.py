@@ -200,6 +200,5 @@ print(f"Missing values after merge:\n{merged_df.isnull().sum()}")
 
 # 11. saving the merged dataset
 # this is the final merged dataset that will be uploaded to s3
-# and used for all the analysis going forward
 merged_df.to_csv('data/processed/merged_data.csv', index=False)
 print("\nMerged dataset saved to data/processed/merged_data.csv")
