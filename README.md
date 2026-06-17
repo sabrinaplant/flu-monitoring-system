@@ -2,8 +2,8 @@
 
 A cloud-based Big Data pipeline that integrates WHO FluNet influenza surveillance data with Open-Meteo weather data to identify seasonal trends, environmental correlations and regional risk levels, presented through an interactive Streamlit dashboard.
 
-## Project Structure
-# src
+# Project Structure
+## src
 preprocessing.py – Data cleaning, weather API retrieval and dataset merging
 analysis.py – Time series analysis, correlation analysis and risk scoring
 model.py – Linear Regression and Rolling Average forecasting models
@@ -13,21 +13,21 @@ verify_s3.py – Verifies successful S3 uploads
 check_data.py – Dataset validation and integrity checks
 find_countries.py – Diagnostic script for country naming inconsistencies
 
-# data
+## data
 raw – Original WHO FluNet dataset
 processed – Cleaned, merged and analysis-ready datasets
 
-# outputs
+## outputs
 charts – Generated visualisations and figures
 tables – Risk scoring and forecasting outputs
 
-# testing
+## testing
 test_pipeline.py – Pytest suite containing 24 automated tests
 
-# databricks
+## databricks
 flu_analysis.ipynb – Databricks notebook used for PySpark analysis
 
-# Configuration files
+## Configuration files
 .env – AWS credentials 
 .gitignore – Git exclusion rules
 requirements.txt – Python package dependencies
