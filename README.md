@@ -4,18 +4,18 @@ A cloud-based Big Data pipeline that integrates WHO FluNet influenza surveillanc
 
 # Project Structure
 ## src
-**preprocessing.py** – Data cleaning, weather API retrieval and dataset merging
-**analysis.py** – Time series analysis, correlation analysis and risk scoring
-**model.py** – Linear Regression and Rolling Average forecasting models
-**dashboard.py** – Interactive Streamlit dashboard
-**upload_to_s3.py** – Uploads processed files to Amazon S3
-**verify_s3.py** – Verifies successful S3 uploads
-**check_data.py** – Dataset validation and integrity checks
-**find_countries.py** – Diagnostic script for country naming inconsistencies
+- **preprocessing.py** – Data cleaning, weather API retrieval and dataset merging
+- **analysis.py** – Time series analysis, correlation analysis and risk scoring
+- **model.py** – Linear Regression and Rolling Average forecasting models
+- **dashboard.py** – Interactive Streamlit dashboard
+- **upload_to_s3.py** – Uploads processed files to Amazon S3
+- **verify_s3.py** – Verifies successful S3 uploads
+- **check_data.py** – Dataset validation and integrity checks
+- **find_countries.py** – Diagnostic script for country naming inconsistencies
 
 ## data
-**raw** – Original WHO FluNet dataset
-**processed** – Cleaned, merged and analysis-ready datasets
+- **raw** – Original WHO FluNet dataset
+- **processed** – Cleaned, merged and analysis-ready datasets
 
 ## outputs
 **charts** – Generated visualisations and figures
@@ -61,11 +61,11 @@ Download `VIW_FNT.csv` from https://www.who.int/tools/flunet and save to `data/r
 Run each script in order:
 
 
-**python src/preprocessing.py**
-**python src/analysis.py**
-**python src/model.py**
-**python src/upload_to_s3.py**
-**python src/verify_s3.py**
+- **python src/preprocessing.py**
+- **python src/analysis.py**
+- **python src/model.py**
+- **python src/upload_to_s3.py**
+- **python src/verify_s3.py**
 
 ### Run the dashboard
 
