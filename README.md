@@ -18,8 +18,8 @@ A cloud-based Big Data pipeline that integrates WHO FluNet influenza surveillanc
 - **processed** – Cleaned, merged and analysis-ready datasets
 
 ## outputs
-**charts** – Generated visualisations and figures
-**tables** – Risk scoring and forecasting outputs
+- **charts** – Generated visualisations and figures
+- **tables** – Risk scoring and forecasting outputs
 
 ## testing
 test_pipeline.py – Pytest suite containing 24 automated tests
@@ -28,17 +28,17 @@ test_pipeline.py – Pytest suite containing 24 automated tests
 flu_analysis.ipynb – Databricks notebook used for PySpark analysis
 
 ## Configuration files
-**.env** – AWS credentials 
-**.gitignore** – Git exclusion rules
-**requirements.txt** – Python package dependencies
-**README.md** – Project documentation
+- **.env** – AWS credentials 
+- **.gitignore** – Git exclusion rules
+- **requirements.txt** – Python package dependencies
+- **README.md** – Project documentation
 
 ## Setup Instructions
 
 ### 1. Clone the repository
 
-git clone https://github.com/sabrinaplant/flu-monitoring-system.git
-cd flu-monitoring-system
+- git clone https://github.com/sabrinaplant/flu-monitoring-system.git
+- cd flu-monitoring-system
 
 ### 2. Create and activate virtual environment
 
