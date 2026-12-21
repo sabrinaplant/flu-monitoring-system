@@ -2,6 +2,12 @@
 
 A cloud-based Big Data pipeline that integrates WHO FluNet influenza surveillance data with Open-Meteo weather data to identify seasonal trends, environmental correlations and regional risk levels, presented through an interactive Streamlit dashboard.
 
+![Global weekly influenza cases, 2010–2026](outputs/charts/global_flu_trend.png)
+*Global weekly confirmed flu cases, 2010–2026: the flat line in 2020–21 during COVID-19 restrictions, followed by much larger peaks afterwards.*
+
+![Regional risk scores by country](outputs/charts/risk_scores.png)
+*Risk score for each of the 20 countries over the last 52 weeks, classed as high, medium or low.*
+
 ## Why this project matters
 
 Seasonal flu causes up to 650,000 respiratory deaths worldwide every year, yet most surveillance systems only report raw case counts. This project asks whether combining flu data with weather data in a cloud pipeline can give clearer, more useful risk signals. Key findings across 20 countries (2010–2026):
