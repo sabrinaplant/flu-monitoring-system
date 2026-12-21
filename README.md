@@ -93,5 +93,5 @@ python -m pytest tests/test_pipeline.py -v
 - Amazon S3 bucket: flu-monitoring-sabrina-2026 (eu-west-2)
 - Apache Spark via Databricks Community Edition
 
-## Report
-The full technical report is included as `Technical Report.pdf`. A demo video of the dashboard was recorded for the module but is not stored in this repository because of its size.
+## Demo
+A demo video of the dashboard was recorded for the module but is not stored in this repository because of its size.
